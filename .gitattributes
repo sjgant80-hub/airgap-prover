@@ -6,3 +6,4 @@
 *.sh text eol=lf
 *.pcap binary
 *.webmanifest text eol=lf
+vendor/light/** -text
